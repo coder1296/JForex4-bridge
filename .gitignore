@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.class
+
+# Binaries / archives
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
